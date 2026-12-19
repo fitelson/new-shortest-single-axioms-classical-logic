@@ -1,0 +1,43 @@
+% Shortened complete-basis Prover9 2009-11A replay for A13
+
+set(raw).
+set(hyper_resolution).
+set(prolog_style_variables).
+set(input_sos_first).
+set(breadth_first_hints).
+assign(max_weight, 0).
+assign(max_proofs, 1).
+
+formulas(assumptions).
+-t(X) | -t(i(X,Y)) | t(Y) # label(condensed_detachment).
+t(i(i(P,Q),i(i(i(R,i(S,T)),i(Q,i(o,S))),i(P,S)))) # label(A13_Co).
+end_of_list.
+
+formulas(goals).
+    (t(i(i(i(P,Q),R),i(i(R,P),i(S,P)))) &
+        t(o)).
+end_of_list.
+
+formulas(hints).
+t(i(i(A,B),i(i(i(C,i(D,E)),i(B,i(o,D))),i(A,D)))). % CD proof line 1
+t(i(i(i(A,i(B,C)),i(i(i(i(D,i(E,F)),i(G,i(o,E))),i(H,E)),i(o,B))),i(i(H,G),B))). % CD proof line 2
+t(i(i(i(A,i(B,C)),i(i(i(D,E),F),i(o,B))),i(i(i(G,i(F,H)),i(i(i(i(I,i(J,K)),i(E,i(o,J))),i(D,J)),i(o,F))),B))). % CD proof line 3
+t(i(i(i(i(i(A,i(B,C)),i(D,i(o,B))),i(E,B)),F),i(i(E,D),F))). % CD proof line 4
+t(i(i(A,B),i(i(B,C),i(A,C)))). % CD proof line 5
+t(i(i(i(i(A,B),i(C,B)),D),i(i(C,A),D))). % CD proof line 6
+t(i(i(i(i(A,B),C),D),i(i(i(i(B,E),i(A,E)),C),D))). % CD proof line 7
+t(i(i(i(i(i(A,B),C),i(i(D,B),C)),E),i(i(A,D),E))). % CD proof line 8
+t(i(i(i(A,B),A),A)). % CD proof line 9
+t(i(i(i(i(i(A,B),C),i(D,C)),i(i(i(i(E,i(F,G)),i(H,i(o,F))),i(I,F)),i(o,A))),i(i(I,H),A))). % CD proof line 10
+t(i(i(i(i(A,B),C),B),i(A,B))). % CD proof line 11
+t(i(i(i(A,B),A),i(i(C,D),A))). % CD proof line 12
+t(i(i(i(i(A,B),C),D),i(i(i(C,E),C),D))). % CD proof line 13
+t(i(i(i(A,B),A),i(i(A,B),B))). % CD proof line 14
+t(i(i(i(A,B),A),i(i(A,C),C))). % CD proof line 15
+t(i(A,i(i(A,B),B))). % CD proof line 16
+t(i(i(i(A,B),A),i(C,A))). % CD proof line 17
+t(i(i(i(i(i(A,B),A),i(C,A)),D),D)). % CD proof line 18
+t(i(i(i(A,B),C),i(i(C,A),i(D,A)))). % CD proof line 19
+t(i(i(i(A,i(i(i(B,C),i(o,B)),D)),i(i(i(i(E,i(F,G)),i(i(B,H),i(o,F))),i(I,F)),i(o,i(i(B,C),i(o,B))))),B)). % CD proof line 20
+t(o). % CD proof line 21
+end_of_list.

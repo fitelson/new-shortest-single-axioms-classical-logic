@@ -1,0 +1,263 @@
+============================== Prover9 ===============================
+Prover9 (64) version 2009-11A, November 2009.
+Process 45835 was started by fitelson on BEFMBP.local,
+Sat Dec 19 17:57:09 2026
+The command was "vendor/prover9-2009-11A/bin/macos-arm64/prover9 -f proofs/shortened_2026-12/prover9/equational/CN/E_CN.in".
+============================== end of head ===========================
+
+============================== INPUT =================================
+
+% Reading from file proofs/shortened_2026-12/prover9/equational/CN/E_CN.in
+
+set(raw).
+    % set(raw) -> clear(auto).
+    % clear(auto) -> clear(auto_inference).
+    % clear(auto) -> clear(auto_setup).
+    % clear(auto_setup) -> clear(predicate_elim).
+    % clear(auto_setup) -> assign(eq_defs, pass).
+    % clear(auto) -> clear(auto_limits).
+    % clear(auto_limits) -> assign(max_weight, "1000000000000.000").
+    % clear(auto_limits) -> assign(sos_limit, -1).
+    % clear(auto) -> clear(auto_denials).
+    % clear(auto) -> clear(auto_process).
+    % set(raw) -> clear(ordered_res).
+    % set(raw) -> clear(ordered_para).
+    % set(raw) -> set(para_into_vars).
+    % set(raw) -> set(para_from_small).
+    % set(raw) -> clear(ordered_para).
+    % set(raw) -> clear(back_demod).
+    % set(raw) -> clear(cac_redundancy).
+    % set(raw) -> assign(backsub_check, 2147483647).
+    % set(raw) -> set(lightest_first).
+    % set(lightest_first) -> assign(weight_part, 1).
+    % set(lightest_first) -> assign(age_part, 0).
+    % set(lightest_first) -> assign(false_part, 0).
+    % set(lightest_first) -> assign(true_part, 0).
+    % set(lightest_first) -> assign(random_part, 0).
+    % set(raw) -> assign(literal_selection, none).
+set(prolog_style_variables).
+set(paramodulation).
+set(para_units_only).
+    % set(para_units_only) -> assign(para_lit_limit, 1).
+set(para_from_small).
+set(unit_deletion).
+set(restrict_denials).
+set(input_sos_first).
+set(breadth_first_hints).
+assign(max_weight,0).
+assign(max_proofs,1).
+clear(print_given).
+
+formulas(sos).
+i(i(i(i(A,i(B,C)),D),B),n(i(D,n(B)))) = D.
+end_of_list.
+
+formulas(hints).
+i(i(i(i(A,i(i(B,n(C)),D)),i(i(i(E,i(C,F)),B),C)),i(B,n(C))),n(B)) = i(i(i(E,i(C,F)),B),C).
+i(i(i(i(i(A,i(B,C)),D),B),D),n(i(n(D),n(D)))) = n(D).
+i(n(A),n(i(A,n(n(i(n(A),n(A))))))) = A.
+i(i(i(i(A,B),C),n(B)),n(i(C,n(n(B))))) = C.
+i(i(i(i(i(A,i(i(B,n(C)),D)),i(i(i(E,i(C,F)),B),C)),i(B,n(C))),n(B)),n(i(B,n(C)))) = B.
+i(A,n(i(n(A),n(n(i(A,n(B))))))) = n(A).
+i(i(i(i(A,n(B)),C),B),n(i(C,n(B)))) = C.
+i(i(A,A),n(i(n(i(A,n(B))),n(A)))) = n(i(A,n(B))).
+i(i(i(i(A,i(i(n(i(B,n(C))),n(B)),D)),i(B,B)),i(n(i(B,n(C))),n(B))),n(n(i(B,n(C))))) = i(B,B).
+i(i(i(i(A,A),B),n(i(A,n(C)))),n(i(B,n(n(i(A,n(C))))))) = B.
+i(i(A,B),n(i(n(B),n(n(i(i(A,B),n(n(B)))))))) = n(B).
+i(n(A),n(i(n(n(A)),n(n(A))))) = n(n(A)).
+i(i(i(i(i(A,i(i(B,n(i(n(B),n(n(i(B,n(C))))))),D)),i(i(i(E,i(i(n(B),n(n(i(B,n(C))))),F)),B),i(n(B),n(n(i(B,n(C))))))),i(B,n(i(n(B),n(n(i(B,n(C)))))))),n(B)),n(n(B))) = B.
+i(i(i(i(A,n(B)),C),i(D,B)),n(i(C,n(i(D,B))))) = C.
+i(i(i(A,B),i(C,n(A))),n(i(B,n(i(C,n(A)))))) = B.
+i(A,n(i(i(B,n(A)),n(n(i(A,n(i(B,n(A))))))))) = i(B,n(A)).
+i(i(i(i(A,n(i(B,n(C)))),D),i(B,B)),n(i(D,n(i(B,B))))) = D.
+i(i(i(i(A,n(i(B,n(C)))),D),i(C,C)),n(i(D,n(i(C,C))))) = D.
+i(i(i(A,B),i(C,C)),n(i(B,n(i(C,C))))) = B.
+i(i(i(A,n(B)),i(n(n(B)),n(n(B)))),n(n(n(B)))) = n(B).
+i(i(i(i(i(A,i(B,C)),D),B),i(n(n(D)),n(n(D)))),n(n(n(D)))) = n(D).
+i(i(i(A,i(i(i(B,i(C,D)),n(C)),C)),i(n(C),n(C))),n(n(C))) = i(i(i(B,i(C,D)),n(C)),C).
+i(i(i(A,i(n(B),C)),n(n(B))),n(B)) = n(B).
+i(i(i(A,i(n(B),C)),n(i(i(D,B),n(i(n(B),n(n(i(i(D,B),n(n(B)))))))))),n(B)) = n(B).
+i(i(A,B),n(B)) = n(B).
+n(n(A)) = A.
+i(i(A,n(B)),B) = n(n(B)).
+i(i(A,n(B)),B) = B.
+i(i(i(i(A,B),C),A),n(i(C,n(A)))) = C.
+i(i(A,B),n(i(A,n(B)))) = A.
+i(i(i(A,i(B,A)),i(B,n(A))),n(B)) = i(B,A).
+i(i(A,B),A) = A.
+i(i(A,n(B)),n(i(i(C,B),n(n(i(i(A,n(B)),n(i(C,B)))))))) = i(C,B).
+i(i(A,B),i(C,n(B))) = i(C,n(B)).
+i(i(A,n(B)),n(i(A,B))) = A.
+i(i(i(A,B),n(i(C,n(B)))),n(i(C,n(B)))) = i(A,B).
+i(i(i(A,B),C),A) = i(C,n(i(C,n(A)))).
+i(i(i(A,B),C),A) = i(i(i(A,D),C),A).
+i(i(i(A,B),C),A) = i(C,A).
+i(i(A,B),n(A)) = i(B,n(A)).
+i(i(A,n(B)),n(i(i(B,A),B))) = i(B,A).
+i(i(A,n(B)),n(B)) = i(B,A).
+i(i(A,B),B) = i(n(A),B).
+i(n(A),n(B)) = i(B,A).
+i(n(A),B) = i(n(B),A).
+i(i(i(A,B),i(C,n(B))),n(i(C,B))) = C.
+i(n(i(A,B)),i(C,B)) = i(A,i(C,B)).
+i(n(i(A,B)),i(C,B)) = i(C,i(A,B)).
+i(A,i(B,C)) = i(B,i(A,C)).
+i(n(A),i(B,C)) = i(B,i(n(C),A)).
+i(n(A),i(B,C)) = i(B,i(i(C,A),A)).
+i(i(A,B),i(C,B)) = i(n(B),i(C,A)).
+end_of_list.
+
+formulas(goals).
+i(n(P),i(Q,R)) = i(i(R,P),i(Q,P)) & i(i(P,Q),P) = P.
+end_of_list.
+
+============================== end of input ==========================
+
+============================== PROCESS NON-CLAUSAL FORMULAS ==========
+
+% Formulas that are not ordinary clauses:
+1 i(n(P),i(Q,R)) = i(i(R,P),i(Q,P)) & i(i(P,Q),P) = P # label(non_clause) # label(goal).  [goal].
+
+============================== end of process non-clausal formulas ===
+
+============================== PROCESS INITIAL CLAUSES ===============
+
+% Clauses before input processing:
+
+formulas(usable).
+end_of_list.
+
+formulas(sos).
+i(i(i(i(A,i(B,C)),D),B),n(i(D,n(B)))) = D.  [assumption].
+i(n(c1),i(c2,c3)) != i(i(c3,c1),i(c2,c1)) | i(i(c1,c2),c1) != c1.  [deny(1)].
+end_of_list.
+
+formulas(demodulators).
+end_of_list.
+
+% 52 hints input.
+
+Term ordering decisions:
+Predicate symbol precedence:  predicate_order([ = ]).
+Function symbol precedence:  function_order([ c1, c2, c3, i, n ]).
+After inverse_order:  (no changes).
+
+kept:      2 i(i(i(i(A,i(B,C)),D),B),n(i(D,n(B)))) = D.  [assumption].
+kept:      3 i(n(c1),i(c2,c3)) != i(i(c3,c1),i(c2,c1)) | i(i(c1,c2),c1) != c1.  [deny(1)].
+
+============================== end of process initial clauses ========
+
+============================== CLAUSES FOR SEARCH ====================
+
+% Clauses after input processing:
+
+formulas(usable).
+3 i(n(c1),i(c2,c3)) != i(i(c3,c1),i(c2,c1)) | i(i(c1,c2),c1) != c1.  [deny(1)].
+end_of_list.
+
+formulas(sos).
+2 i(i(i(i(A,i(B,C)),D),B),n(i(D,n(B)))) = D.  [assumption].
+end_of_list.
+
+formulas(demodulators).
+end_of_list.
+
+% 52 hints (52 processed, 0 redundant).
+
+============================== end of clauses for search =============
+
+============================== SEARCH ================================
+
+% Starting search at 0.00 seconds.
+
+============================== PROOF =================================
+
+% Proof 1 at 0.10 (+ 0.01) seconds.
+% Length of proof is 57.
+% Level of proof is 44.
+% Maximum clause weight is 21.000.
+% Given clauses 52.
+
+1 i(n(P),i(Q,R)) = i(i(R,P),i(Q,P)) & i(i(P,Q),P) = P # label(non_clause) # label(goal).  [goal].
+2 i(i(i(i(A,i(B,C)),D),B),n(i(D,n(B)))) = D.  [assumption].
+3 i(n(c1),i(c2,c3)) != i(i(c3,c1),i(c2,c1)) | i(i(c1,c2),c1) != c1.  [deny(1)].
+4 i(i(i(i(A,i(i(B,n(C)),D)),i(i(i(E,i(C,F)),B),C)),i(B,n(C))),n(B)) = i(i(i(E,i(C,F)),B),C).  [para(2(a,1),2(a,1,2,1))].
+5 i(i(i(i(i(A,i(B,C)),D),B),D),n(i(n(D),n(D)))) = n(D).  [para(4(a,1),2(a,1,1,1))].
+6 i(i(i(i(i(A,i(i(B,n(C)),D)),i(i(i(E,i(C,F)),B),C)),i(B,n(C))),n(B)),n(i(B,n(C)))) = B.  [para(4(a,2),2(a,1,1))].
+7 i(n(A),n(i(A,n(n(i(n(A),n(A))))))) = A.  [para(5(a,1),2(a,1,1))].
+8 i(i(i(i(A,B),C),n(B)),n(i(C,n(n(B))))) = C.  [para(7(a,1),2(a,1,1,1,1,2))].
+9 i(A,n(i(n(A),n(n(i(A,n(B))))))) = n(A).  [para(6(a,1),8(a,1,1))].
+10 i(i(i(i(A,n(B)),C),B),n(i(C,n(B)))) = C.  [para(9(a,1),2(a,1,1,1,1,2))].
+11 i(i(i(i(i(A,i(i(B,n(i(n(B),n(n(i(B,n(C))))))),D)),i(i(i(E,i(i(n(B),n(n(i(B,n(C))))),F)),B),i(n(B),n(n(i(B,n(C))))))),i(B,n(i(n(B),n(n(i(B,n(C)))))))),n(B)),n(n(B))) = B.  [para(9(a,1),6(a,1,2,1))].
+12 i(n(A),n(i(n(n(A)),n(n(A))))) = n(n(A)).  [para(7(a,1),9(a,1,2,1,2,1,1))].
+13 i(i(A,A),n(i(n(i(A,n(B))),n(A)))) = n(i(A,n(B))).  [para(6(a,1),10(a,1,1,1))].
+14 i(i(i(i(A,n(i(B,n(C)))),D),i(B,B)),n(i(D,n(i(B,B))))) = D.  [para(13(a,1),2(a,1,1,1,1,2))].
+15 i(i(i(i(A,i(i(n(i(B,n(C))),n(B)),D)),i(B,B)),i(n(i(B,n(C))),n(B))),n(n(i(B,n(C))))) = i(B,B).  [para(13(a,1),2(a,1,2,1))].
+16 i(i(i(i(A,A),B),n(i(A,n(C)))),n(i(B,n(n(i(A,n(C))))))) = B.  [para(15(a,1),10(a,1,1,1,1))].
+17 i(i(A,B),n(i(n(B),n(n(i(i(A,B),n(n(B)))))))) = n(B).  [para(8(a,1),16(a,1,1))].
+18 i(i(i(i(A,n(B)),C),i(D,B)),n(i(C,n(i(D,B))))) = C.  [para(17(a,1),2(a,1,1,1,1,2))].
+19 i(i(i(A,B),i(C,n(A))),n(i(B,n(i(C,n(A)))))) = B.  [para(11(a,1),18(a,1,1,1,1))].
+20 i(i(A,n(B)),n(i(i(C,B),n(n(i(i(A,n(B)),n(i(C,B)))))))) = i(C,B).  [para(18(a,1),16(a,1,1))].
+21 i(A,n(i(i(B,n(A)),n(n(i(A,n(i(B,n(A))))))))) = i(B,n(A)).  [para(19(a,1),16(a,1,1))].
+22 i(i(i(i(A,n(i(B,n(C)))),D),i(C,C)),n(i(D,n(i(C,C))))) = D.  [para(21(a,1),14(a,1,1,1,1,2,1))].
+23 i(i(i(A,B),i(C,C)),n(i(B,n(i(C,C))))) = B.  [para(2(a,1),22(a,1,1,1,1))].
+24 i(i(i(A,i(i(i(B,i(C,D)),n(C)),C)),i(n(C),n(C))),n(n(C))) = i(i(i(B,i(C,D)),n(C)),C).  [para(2(a,1),23(a,1,2,1))].
+25 i(i(i(A,n(B)),i(n(n(B)),n(n(B)))),n(n(n(B)))) = n(B).  [para(12(a,1),23(a,1,2,1))].
+26 i(i(i(i(i(A,i(B,C)),D),B),i(n(n(D)),n(n(D)))),n(n(n(D)))) = n(D).  [para(4(a,1),25(a,1,1,1))].
+27 i(i(i(A,i(n(B),C)),n(n(B))),n(B)) = n(B).  [para(26(a,1),24(a,1)),flip(a)].
+28 i(i(i(A,i(n(B),C)),n(i(i(D,B),n(i(n(B),n(n(i(i(D,B),n(n(B)))))))))),n(B)) = n(B).  [para(17(a,2),27(a,1,1,2,1))].
+29 i(i(A,B),n(B)) = n(B).  [para(2(a,1),28(a,1,1))].
+30 n(n(A)) = A.  [para(29(a,1),11(a,1))].
+32 n(n(A)) = i(i(B,n(A)),A).  [para(30(a,1),29(a,1,2)),flip(a)].
+35 i(i(A,n(B)),B) = B.  [para(32(a,1),30(a,1))].
+36 i(i(i(i(A,B),C),A),n(i(C,n(A)))) = C.  [para(35(a,1),2(a,1,1,1,1))].
+39 i(i(A,B),n(i(A,n(B)))) = A.  [para(35(a,1),36(a,1,1,1))].
+40 i(i(i(A,i(B,A)),i(B,n(A))),n(B)) = i(B,A).  [para(39(a,1),19(a,1,2,1))].
+41 i(i(A,n(B)),n(i(A,B))) = A.  [para(30(a,1),39(a,1,2,1,2))].
+42 i(i(A,B),A) = A.  [para(40(a,1),35(a,1,1))].
+43 i(n(c1),i(c2,c3)) != i(i(c3,c1),i(c2,c1)).  [back_unit_del(3),unit_del(b,42)].
+45 i(i(A,B),i(C,n(B))) = i(C,n(B)).  [para(20(a,1),42(a,1,1))].
+46 i(i(i(A,B),n(i(C,n(B)))),n(i(C,n(B)))) = i(A,B).  [para(45(a,1),41(a,1,2,1))].
+47 i(i(i(A,B),i(C,n(B))),n(i(C,B))) = C.  [para(45(a,2),41(a,1,1))].
+48 i(i(i(A,B),C),A) = i(C,n(i(C,n(A)))).  [para(36(a,1),46(a,1,1)),flip(a)].
+49 i(i(i(A,B),C),A) = i(i(i(A,D),C),A).  [para(48(a,2),48(a,2))].
+50 i(i(i(A,B),C),A) = i(C,A).  [para(35(a,1),49(a,1,1)),flip(a)].
+51 i(i(A,B),n(A)) = i(B,n(A)).  [para(7(a,1),50(a,1,1,1))].
+52 i(n(i(A,B)),i(C,B)) = i(A,i(C,B)).  [para(47(a,1),50(a,1,1)),flip(a)].
+53 i(i(A,n(B)),n(i(i(B,A),B))) = i(B,A).  [para(51(a,1),41(a,1,1))].
+54 i(i(A,n(B)),n(B)) = i(B,A).  [para(42(a,1),53(a,1,2,1))].
+56 i(n(A),B) = i(i(A,B),B).  [para(54(a,1),50(a,1,1)),flip(a)].
+57 i(n(A),n(B)) = i(B,A).  [para(56(a,2),54(a,1))].
+58 i(n(A),B) = i(n(B),A).  [para(30(a,1),57(a,1,2))].
+60 i(n(i(A,B)),i(C,B)) = i(C,i(A,B)).  [para(58(a,1),52(a,1))].
+61 i(A,i(B,C)) = i(B,i(A,C)).  [para(60(a,1),52(a,1))].
+62 i(n(A),i(B,C)) = i(B,i(n(C),A)).  [para(58(a,1),61(a,1,2)),flip(a)].
+63 i(n(A),i(B,C)) = i(B,i(i(C,A),A)).  [para(56(a,1),62(a,2,2))].
+64 i(n(A),i(B,C)) = i(i(C,A),i(B,A)).  [para(63(a,2),61(a,1))].
+65 $F.  [resolve(64,a,43,a)].
+
+============================== end of proof ==========================
+
+============================== STATISTICS ============================
+
+Given=52. Generated=52938. Kept=63. proofs=1.
+Usable=43. Sos=7. Demods=0. Limbo=0, Disabled=14. Hints=52.
+Kept_by_rule=0, Deleted_by_rule=51955.
+Forward_subsumed=920. Back_subsumed=11.
+Sos_limit_deleted=0. Sos_displaced=0. Sos_removed=0.
+New_demodulators=0 (0 lex), Back_demodulated=0. Back_unit_deleted=1.
+Demod_attempts=0. Demod_rewrites=0.
+Res_instance_prunes=0. Para_instance_prunes=0. Basic_paramod_prunes=0.
+Nonunit_fsub_feature_tests=0. Nonunit_bsub_feature_tests=1.
+Megabytes=0.27.
+User_CPU=0.10, System_CPU=0.01, Wall_clock=0.
+
+============================== end of statistics =====================
+
+============================== end of search =========================
+
+THEOREM PROVED
+
+Exiting with 1 proof.
+
+Process 45835 exit (max_proofs) Sat Dec 19 17:57:09 2026

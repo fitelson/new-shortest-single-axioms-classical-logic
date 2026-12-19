@@ -9,8 +9,9 @@ authors:
   - family-names: Walsh
     given-names: Matthew J.
   - name: OpenAI Codex
-version: 1.1.0
-date-released: 2026-10-17
+version: 1.2.0
+date-released: 2026-12-19
+repository-code: "https://github.com/fitelson/new-shortest-single-axioms-classical-logic"
 license: MIT
 keywords:
   - automated theorem proving
@@ -18,3 +19,6 @@ keywords:
   - single axioms
   - condensed detachment
   - equational logic
+  - proof shortening
+  - Prover9
+  - Vampire

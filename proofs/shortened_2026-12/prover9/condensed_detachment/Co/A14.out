@@ -1,0 +1,325 @@
+============================== Prover9 ===============================
+Prover9 (64) version 2009-11A, November 2009.
+Process 45821 was started by fitelson on BEFMBP.local,
+Sat Dec 19 17:57:08 2026
+The command was "vendor/prover9-2009-11A/bin/macos-arm64/prover9 -f proofs/shortened_2026-12/prover9/condensed_detachment/Co/A14.in".
+============================== end of head ===========================
+
+============================== INPUT =================================
+
+% Reading from file proofs/shortened_2026-12/prover9/condensed_detachment/Co/A14.in
+
+set(raw).
+    % set(raw) -> clear(auto).
+    % clear(auto) -> clear(auto_inference).
+    % clear(auto) -> clear(auto_setup).
+    % clear(auto_setup) -> clear(predicate_elim).
+    % clear(auto_setup) -> assign(eq_defs, pass).
+    % clear(auto) -> clear(auto_limits).
+    % clear(auto_limits) -> assign(max_weight, "1000000000000.000").
+    % clear(auto_limits) -> assign(sos_limit, -1).
+    % clear(auto) -> clear(auto_denials).
+    % clear(auto) -> clear(auto_process).
+    % set(raw) -> clear(ordered_res).
+    % set(raw) -> clear(ordered_para).
+    % set(raw) -> set(para_into_vars).
+    % set(raw) -> set(para_from_small).
+    % set(raw) -> clear(ordered_para).
+    % set(raw) -> clear(back_demod).
+    % set(raw) -> clear(cac_redundancy).
+    % set(raw) -> assign(backsub_check, 2147483647).
+    % set(raw) -> set(lightest_first).
+    % set(lightest_first) -> assign(weight_part, 1).
+    % set(lightest_first) -> assign(age_part, 0).
+    % set(lightest_first) -> assign(false_part, 0).
+    % set(lightest_first) -> assign(true_part, 0).
+    % set(lightest_first) -> assign(random_part, 0).
+    % set(raw) -> assign(literal_selection, none).
+set(hyper_resolution).
+    % set(hyper_resolution) -> set(pos_hyper_resolution).
+set(prolog_style_variables).
+set(input_sos_first).
+set(breadth_first_hints).
+assign(max_weight,0).
+assign(max_proofs,1).
+
+formulas(assumptions).
+-t(X) | -t(i(X,Y)) | t(Y) # label(condensed_detachment).
+t(i(i(P,Q),i(i(i(i(o,P),R),i(i(S,T),P)),i(T,Q)))) # label(A14_Co).
+end_of_list.
+
+formulas(goals).
+t(i(i(i(P,Q),R),i(i(R,P),i(S,P)))) & t(o).
+end_of_list.
+
+formulas(hints).
+t(i(i(A,B),i(i(i(i(o,A),C),i(i(D,E),A)),i(E,B)))).
+t(i(i(i(i(o,i(A,B)),C),i(i(D,E),i(A,B))),i(E,i(i(i(i(o,A),F),i(i(G,H),A)),i(H,B))))).
+t(i(i(i(A,B),i(o,i(B,C))),i(i(i(i(o,B),D),i(i(E,F),B)),i(F,C)))).
+t(i(i(i(A,B),i(B,C)),i(i(i(i(o,B),D),i(i(E,F),B)),i(F,C)))).
+t(i(i(i(i(o,i(i(A,B),i(B,C))),D),i(i(E,F),i(i(A,B),i(B,C)))),i(F,i(i(i(i(o,B),G),i(i(H,I),B)),i(I,C))))).
+t(i(i(i(A,i(B,C)),i(o,i(i(B,C),i(C,D)))),i(i(i(i(o,C),E),i(i(F,G),C)),i(G,D)))).
+t(i(i(i(A,B),C),i(i(i(i(o,B),D),i(i(E,F),B)),i(F,C)))).
+t(i(i(i(A,i(B,C)),i(C,D)),i(i(i(i(o,C),E),i(i(F,G),C)),i(G,D)))).
+t(i(i(i(i(o,A),B),i(i(C,D),A)),i(D,i(i(i(i(o,E),F),i(i(G,H),E)),i(H,A))))).
+t(i(i(i(i(o,i(i(i(o,A),o),i(i(B,C),A))),D),i(i(E,F),i(i(i(o,A),o),i(i(B,C),A)))),i(F,i(C,i(i(B,C),A))))).
+t(i(i(i(A,i(i(o,B),o)),i(i(C,D),B)),i(D,i(i(C,D),B)))).
+t(i(i(i(i(o,A),B),i(i(C,D),A)),i(D,i(i(E,A),A)))).
+t(i(i(i(i(o,i(i(A,o),B)),C),i(i(D,E),i(i(A,o),B))),i(E,B))).
+t(i(i(i(A,i(B,o)),C),C)).
+t(i(i(i(i(o,A),B),i(i(C,D),A)),i(D,A))).
+t(i(i(i(i(o,i(i(A,B),C)),D),i(i(E,F),i(i(A,B),C))),i(F,i(B,C)))).
+t(i(i(i(A,B),C),i(B,C))).
+t(i(i(i(A,B),i(i(C,D),E)),i(B,i(D,E)))).
+t(i(i(o,i(A,B)),i(i(i(C,D),A),i(D,B)))).
+t(i(i(A,B),i(A,i(C,B)))).
+t(i(i(i(i(o,i(A,B)),C),i(i(D,E),i(A,B))),i(E,i(A,i(F,B))))).
+t(i(i(i(A,i(B,C)),i(D,E)),i(C,i(D,i(F,E))))).
+t(i(i(i(A,B),i(B,C)),i(i(i(i(o,B),D),i(i(E,F),B)),i(G,i(F,C))))).
+t(i(i(i(A,B),i(i(C,D),i(B,E))),i(D,i(B,E)))).
+t(i(i(i(A,B),C),i(i(C,D),i(B,D)))).
+t(i(i(i(i(o,i(i(A,B),i(i(C,o),D))),E),i(i(F,G),i(i(A,B),i(i(C,o),D)))),i(G,i(B,D)))).
+t(i(i(i(A,i(i(i(i(o,B),C),i(i(D,E),B)),i(E,F))),G),i(i(i(H,A),i(i(I,B),i(B,F))),G))).
+t(i(i(i(A,B),i(B,C)),i(i(i(D,i(E,o)),B),C))).
+t(i(i(i(i(i(A,i(B,o)),C),D),E),i(i(C,D),E))).
+t(i(i(A,B),i(i(B,C),i(A,C)))).
+t(i(i(i(i(A,B),i(C,B)),D),i(i(C,A),D))).
+t(i(i(i(i(o,A),B),i(i(C,D),A)),i(E,i(D,i(F,A))))).
+t(i(i(i(A,i(o,i(B,C))),B),i(i(o,i(B,C)),C))).
+t(i(i(i(i(o,A),B),i(i(C,D),A)),i(D,i(i(o,i(A,E)),E)))).
+t(i(i(i(A,B),C),i(i(o,i(i(B,C),D)),D))).
+t(i(A,i(i(i(B,C),B),i(D,B)))).
+t(i(i(i(A,B),i(i(C,D),C)),i(B,i(E,C)))).
+t(i(i(A,i(i(B,C),B)),i(A,i(D,B)))).
+t(i(i(i(A,B),C),i(i(C,A),i(D,A)))).
+t(i(i(i(A,i(B,o)),i(o,i(i(B,o),C))),C)).
+t(o).
+end_of_list.
+
+============================== end of input ==========================
+
+============================== PROCESS NON-CLAUSAL FORMULAS ==========
+
+% Formulas that are not ordinary clauses:
+1 t(i(i(i(P,Q),R),i(i(R,P),i(S,P)))) & t(o) # label(non_clause) # label(goal).  [goal].
+
+============================== end of process non-clausal formulas ===
+
+============================== PROCESS INITIAL CLAUSES ===============
+
+% Clauses before input processing:
+
+formulas(usable).
+end_of_list.
+
+formulas(sos).
+-t(A) | -t(i(A,B)) | t(B) # label(condensed_detachment).  [assumption].
+t(i(i(A,B),i(i(i(i(o,A),C),i(i(D,E),A)),i(E,B)))) # label(A14_Co).  [assumption].
+-t(i(i(i(c1,c2),c3),i(i(c3,c1),i(c4,c1)))) | -t(o).  [deny(1)].
+end_of_list.
+
+formulas(demodulators).
+end_of_list.
+
+% 41 hints input.
+
+Term ordering decisions:
+Predicate symbol precedence:  predicate_order([ t ]).
+Function symbol precedence:  function_order([ o, c1, c2, c3, c4, i ]).
+After inverse_order:  (no changes).
+
+kept:      2 -t(A) | -t(i(A,B)) | t(B) # label(condensed_detachment).  [assumption].
+kept:      3 t(i(i(A,B),i(i(i(i(o,A),C),i(i(D,E),A)),i(E,B)))) # label(A14_Co).  [assumption].
+kept:      4 -t(i(i(i(c1,c2),c3),i(i(c3,c1),i(c4,c1)))) | -t(o).  [deny(1)].
+
+============================== end of process initial clauses ========
+
+============================== CLAUSES FOR SEARCH ====================
+
+% Clauses after input processing:
+
+formulas(usable).
+end_of_list.
+
+formulas(sos).
+2 -t(A) | -t(i(A,B)) | t(B) # label(condensed_detachment).  [assumption].
+3 t(i(i(A,B),i(i(i(i(o,A),C),i(i(D,E),A)),i(E,B)))) # label(A14_Co).  [assumption].
+4 -t(i(i(i(c1,c2),c3),i(i(c3,c1),i(c4,c1)))) | -t(o).  [deny(1)].
+end_of_list.
+
+formulas(demodulators).
+end_of_list.
+
+% 41 hints (41 processed, 0 redundant).
+
+============================== end of clauses for search =============
+
+============================== SEARCH ================================
+
+% Starting search at 0.00 seconds.
+
+given #1 (I,wt=8): 2 -t(A) | -t(i(A,B)) | t(B) # label(condensed_detachment).  [assumption].
+
+given #2 (I,wt=0): 3 t(i(i(A,B),i(i(i(i(o,A),C),i(i(D,E),A)),i(E,B)))) # label(A14_Co).  [assumption].
+
+given #3 (I,wt=16): 4 -t(i(i(i(c1,c2),c3),i(i(c3,c1),i(c4,c1)))) | -t(o).  [deny(1)].
+
+given #4 (H,wt=0): 5 t(i(i(i(i(o,i(A,B)),C),i(i(D,E),i(A,B))),i(E,i(i(i(i(o,A),F),i(i(V6,V7),A)),i(V7,B))))).  [hyper(2,a,3,a,b,3,a)].
+
+given #5 (H,wt=0): 6 t(i(i(i(A,B),i(o,i(B,C))),i(i(i(i(o,B),D),i(i(E,F),B)),i(F,C)))).  [hyper(2,a,3,a,b,5,a)].
+
+given #6 (H,wt=0): 7 t(i(i(i(A,B),i(B,C)),i(i(i(i(o,B),D),i(i(E,F),B)),i(F,C)))).  [hyper(2,a,6,a,b,5,a)].
+
+given #7 (H,wt=0): 8 t(i(i(i(i(o,i(i(A,B),i(B,C))),D),i(i(E,F),i(i(A,B),i(B,C)))),i(F,i(i(i(i(o,B),V6),i(i(V7,V8),B)),i(V8,C))))).  [hyper(2,a,7,a,b,3,a)].
+
+given #8 (H,wt=0): 9 t(i(i(i(A,i(B,C)),i(o,i(i(B,C),i(C,D)))),i(i(i(i(o,C),E),i(i(F,V6),C)),i(V6,D)))).  [hyper(2,a,3,a,b,8,a)].
+
+given #9 (H,wt=0): 10 t(i(i(i(A,i(B,C)),i(C,D)),i(i(i(i(o,C),E),i(i(F,V6),C)),i(V6,D)))).  [hyper(2,a,9,a,b,8,a)].
+
+given #10 (H,wt=0): 11 t(i(i(i(A,B),C),i(i(i(i(o,B),D),i(i(E,F),B)),i(F,C)))).  [hyper(2,a,9,a,b,5,a)].
+
+given #11 (H,wt=0): 12 t(i(i(i(i(o,A),B),i(i(C,D),A)),i(D,i(i(i(i(o,E),F),i(i(V6,V7),E)),i(V7,A))))).  [hyper(2,a,11,a,b,11,a)].
+
+given #12 (H,wt=0): 13 t(i(i(i(i(o,i(i(i(o,A),o),i(i(B,C),A))),D),i(i(E,F),i(i(i(o,A),o),i(i(B,C),A)))),i(F,i(C,i(i(B,C),A))))).  [hyper(2,a,12,a,b,6,a)].
+
+given #13 (H,wt=0): 14 t(i(i(i(A,i(i(o,B),o)),i(i(C,D),B)),i(D,i(i(C,D),B)))).  [hyper(2,a,10,a,b,13,a)].
+
+given #14 (H,wt=0): 15 t(i(i(i(i(o,A),B),i(i(C,D),A)),i(D,i(i(E,A),A)))).  [hyper(2,a,14,a,b,10,a)].
+
+given #15 (H,wt=0): 16 t(i(i(i(i(o,i(i(A,o),B)),C),i(i(D,E),i(i(A,o),B))),i(E,B))).  [hyper(2,a,15,a,b,6,a)].
+
+given #16 (H,wt=0): 17 t(i(i(i(A,i(B,o)),C),C)).  [hyper(2,a,10,a,b,16,a)].
+
+given #17 (H,wt=0): 18 t(i(i(i(A,i(B,o)),i(o,i(i(B,o),C))),C)).  [hyper(2,a,3,a,b,16,a)].
+
+given #18 (H,wt=0): 19 t(i(i(i(i(o,i(i(A,B),i(i(C,o),D))),E),i(i(F,V6),i(i(A,B),i(i(C,o),D)))),i(V6,i(B,D)))).  [hyper(2,a,16,a,b,11,a)].
+
+given #19 (H,wt=0): 20 t(i(i(i(i(o,A),B),i(i(C,D),A)),i(D,A))).  [hyper(2,a,17,a,b,11,a)].
+
+given #20 (H,wt=0): 21 t(o).  [hyper(2,a,15,a,b,18,a)].
+
+given #21 (H,wt=0): 22 t(i(i(i(A,B),C),i(B,C))).  [hyper(2,a,10,a,b,20,a)].
+
+given #22 (H,wt=0): 23 t(i(i(i(i(o,i(i(A,B),C)),D),i(i(E,F),i(i(A,B),C))),i(F,i(B,C)))).  [hyper(2,a,20,a,b,11,a)].
+
+given #23 (H,wt=0): 25 t(i(i(i(A,B),i(i(C,D),E)),i(B,i(D,E)))).  [hyper(2,a,23,a,b,22,a)].
+
+given #24 (H,wt=0): 26 t(i(i(o,i(A,B)),i(i(i(C,D),A),i(D,B)))).  [hyper(2,a,6,a,b,25,a)].
+
+given #25 (H,wt=0): 27 t(i(i(A,B),i(A,i(C,B)))).  [hyper(2,a,26,a,b,25,a)].
+
+given #26 (H,wt=0): 30 t(i(i(i(i(o,i(A,B)),C),i(i(D,E),i(A,B))),i(E,i(A,i(F,B))))).  [hyper(2,a,27,a,b,3,a)].
+
+given #27 (H,wt=0): 31 t(i(i(i(A,i(B,C)),i(D,E)),i(C,i(D,i(F,E))))).  [hyper(2,a,30,a,b,25,a)].
+
+given #28 (H,wt=0): 32 t(i(i(i(A,B),i(B,C)),i(i(i(i(o,B),D),i(i(E,F),B)),i(V6,i(F,C))))).  [hyper(2,a,9,a,b,31,a)].
+
+given #29 (H,wt=0): 33 t(i(i(i(i(o,A),B),i(i(C,D),A)),i(E,i(D,i(F,A))))).  [hyper(2,a,27,a,b,32,a)].
+
+given #30 (H,wt=0): 34 t(i(i(i(A,B),i(i(C,D),i(B,E))),i(D,i(B,E)))).  [hyper(2,a,32,a,b,23,a)].
+
+given #31 (H,wt=0): 35 t(i(i(i(A,B),C),i(i(C,D),i(B,D)))).  [hyper(2,a,32,a,b,34,a)].
+
+given #32 (H,wt=0): 36 t(i(i(i(A,i(o,i(B,C))),B),i(i(o,i(B,C)),C))).  [hyper(2,a,6,a,b,34,a)].
+
+given #33 (H,wt=0): 37 t(i(i(i(A,i(i(i(i(o,B),C),i(i(D,E),B)),i(E,F))),V6),i(i(i(V7,A),i(i(V8,B),i(B,F))),V6))).  [hyper(2,a,8,a,b,35,a)].
+
+given #34 (H,wt=0): 38 t(i(i(i(i(o,A),B),i(i(C,D),A)),i(D,i(i(o,i(A,E)),E)))).  [hyper(2,a,36,a,b,11,a)].
+
+given #35 (H,wt=0): 39 t(i(i(i(A,B),i(B,C)),i(i(i(D,i(E,o)),B),C))).  [hyper(2,a,37,a,b,19,a)].
+
+given #36 (H,wt=0): 40 t(i(i(i(A,B),C),i(i(o,i(i(B,C),D)),D))).  [hyper(2,a,10,a,b,38,a)].
+
+given #37 (H,wt=0): 42 t(i(i(i(i(i(A,i(B,o)),C),D),E),i(i(C,D),E))).  [hyper(2,a,39,a,b,35,a)].
+
+given #38 (H,wt=0): 43 t(i(A,i(i(i(B,C),B),i(D,B)))).  [hyper(2,a,40,a,b,33,a)].
+
+given #39 (H,wt=0): 44 t(i(i(A,B),i(i(B,C),i(A,C)))).  [hyper(2,a,35,a,b,42,a)].
+
+given #40 (H,wt=0): 45 t(i(i(i(A,B),i(i(C,D),C)),i(B,i(E,C)))).  [hyper(2,a,43,a,b,26,a)].
+
+given #41 (H,wt=0): 46 t(i(i(i(i(A,B),i(C,B)),D),i(i(C,A),D))).  [hyper(2,a,44,a,b,44,a)].
+
+given #42 (H,wt=0): 47 t(i(i(A,i(i(B,C),B)),i(A,i(D,B)))).  [hyper(2,a,45,a,b,42,a)].
+
+given #43 (H,wt=0): 48 t(i(i(i(A,B),C),i(i(C,A),i(D,A)))).  [hyper(2,a,47,a,b,46,a)].
+
+============================== PROOF =================================
+
+% Proof 1 at 0.00 (+ 0.00) seconds.
+% Length of proof is 45.
+% Level of proof is 29.
+% Maximum clause weight is 16.000.
+% Given clauses 43.
+
+1 t(i(i(i(P,Q),R),i(i(R,P),i(S,P)))) & t(o) # label(non_clause) # label(goal).  [goal].
+2 -t(A) | -t(i(A,B)) | t(B) # label(condensed_detachment).  [assumption].
+3 t(i(i(A,B),i(i(i(i(o,A),C),i(i(D,E),A)),i(E,B)))) # label(A14_Co).  [assumption].
+4 -t(i(i(i(c1,c2),c3),i(i(c3,c1),i(c4,c1)))) | -t(o).  [deny(1)].
+5 t(i(i(i(i(o,i(A,B)),C),i(i(D,E),i(A,B))),i(E,i(i(i(i(o,A),F),i(i(V6,V7),A)),i(V7,B))))).  [hyper(2,a,3,a,b,3,a)].
+6 t(i(i(i(A,B),i(o,i(B,C))),i(i(i(i(o,B),D),i(i(E,F),B)),i(F,C)))).  [hyper(2,a,3,a,b,5,a)].
+7 t(i(i(i(A,B),i(B,C)),i(i(i(i(o,B),D),i(i(E,F),B)),i(F,C)))).  [hyper(2,a,6,a,b,5,a)].
+8 t(i(i(i(i(o,i(i(A,B),i(B,C))),D),i(i(E,F),i(i(A,B),i(B,C)))),i(F,i(i(i(i(o,B),V6),i(i(V7,V8),B)),i(V8,C))))).  [hyper(2,a,7,a,b,3,a)].
+9 t(i(i(i(A,i(B,C)),i(o,i(i(B,C),i(C,D)))),i(i(i(i(o,C),E),i(i(F,V6),C)),i(V6,D)))).  [hyper(2,a,3,a,b,8,a)].
+10 t(i(i(i(A,i(B,C)),i(C,D)),i(i(i(i(o,C),E),i(i(F,V6),C)),i(V6,D)))).  [hyper(2,a,9,a,b,8,a)].
+11 t(i(i(i(A,B),C),i(i(i(i(o,B),D),i(i(E,F),B)),i(F,C)))).  [hyper(2,a,9,a,b,5,a)].
+12 t(i(i(i(i(o,A),B),i(i(C,D),A)),i(D,i(i(i(i(o,E),F),i(i(V6,V7),E)),i(V7,A))))).  [hyper(2,a,11,a,b,11,a)].
+13 t(i(i(i(i(o,i(i(i(o,A),o),i(i(B,C),A))),D),i(i(E,F),i(i(i(o,A),o),i(i(B,C),A)))),i(F,i(C,i(i(B,C),A))))).  [hyper(2,a,12,a,b,6,a)].
+14 t(i(i(i(A,i(i(o,B),o)),i(i(C,D),B)),i(D,i(i(C,D),B)))).  [hyper(2,a,10,a,b,13,a)].
+15 t(i(i(i(i(o,A),B),i(i(C,D),A)),i(D,i(i(E,A),A)))).  [hyper(2,a,14,a,b,10,a)].
+16 t(i(i(i(i(o,i(i(A,o),B)),C),i(i(D,E),i(i(A,o),B))),i(E,B))).  [hyper(2,a,15,a,b,6,a)].
+17 t(i(i(i(A,i(B,o)),C),C)).  [hyper(2,a,10,a,b,16,a)].
+18 t(i(i(i(A,i(B,o)),i(o,i(i(B,o),C))),C)).  [hyper(2,a,3,a,b,16,a)].
+19 t(i(i(i(i(o,i(i(A,B),i(i(C,o),D))),E),i(i(F,V6),i(i(A,B),i(i(C,o),D)))),i(V6,i(B,D)))).  [hyper(2,a,16,a,b,11,a)].
+20 t(i(i(i(i(o,A),B),i(i(C,D),A)),i(D,A))).  [hyper(2,a,17,a,b,11,a)].
+21 t(o).  [hyper(2,a,15,a,b,18,a)].
+22 t(i(i(i(A,B),C),i(B,C))).  [hyper(2,a,10,a,b,20,a)].
+23 t(i(i(i(i(o,i(i(A,B),C)),D),i(i(E,F),i(i(A,B),C))),i(F,i(B,C)))).  [hyper(2,a,20,a,b,11,a)].
+25 t(i(i(i(A,B),i(i(C,D),E)),i(B,i(D,E)))).  [hyper(2,a,23,a,b,22,a)].
+26 t(i(i(o,i(A,B)),i(i(i(C,D),A),i(D,B)))).  [hyper(2,a,6,a,b,25,a)].
+27 t(i(i(A,B),i(A,i(C,B)))).  [hyper(2,a,26,a,b,25,a)].
+30 t(i(i(i(i(o,i(A,B)),C),i(i(D,E),i(A,B))),i(E,i(A,i(F,B))))).  [hyper(2,a,27,a,b,3,a)].
+31 t(i(i(i(A,i(B,C)),i(D,E)),i(C,i(D,i(F,E))))).  [hyper(2,a,30,a,b,25,a)].
+32 t(i(i(i(A,B),i(B,C)),i(i(i(i(o,B),D),i(i(E,F),B)),i(V6,i(F,C))))).  [hyper(2,a,9,a,b,31,a)].
+33 t(i(i(i(i(o,A),B),i(i(C,D),A)),i(E,i(D,i(F,A))))).  [hyper(2,a,27,a,b,32,a)].
+34 t(i(i(i(A,B),i(i(C,D),i(B,E))),i(D,i(B,E)))).  [hyper(2,a,32,a,b,23,a)].
+35 t(i(i(i(A,B),C),i(i(C,D),i(B,D)))).  [hyper(2,a,32,a,b,34,a)].
+36 t(i(i(i(A,i(o,i(B,C))),B),i(i(o,i(B,C)),C))).  [hyper(2,a,6,a,b,34,a)].
+37 t(i(i(i(A,i(i(i(i(o,B),C),i(i(D,E),B)),i(E,F))),V6),i(i(i(V7,A),i(i(V8,B),i(B,F))),V6))).  [hyper(2,a,8,a,b,35,a)].
+38 t(i(i(i(i(o,A),B),i(i(C,D),A)),i(D,i(i(o,i(A,E)),E)))).  [hyper(2,a,36,a,b,11,a)].
+39 t(i(i(i(A,B),i(B,C)),i(i(i(D,i(E,o)),B),C))).  [hyper(2,a,37,a,b,19,a)].
+40 t(i(i(i(A,B),C),i(i(o,i(i(B,C),D)),D))).  [hyper(2,a,10,a,b,38,a)].
+42 t(i(i(i(i(i(A,i(B,o)),C),D),E),i(i(C,D),E))).  [hyper(2,a,39,a,b,35,a)].
+43 t(i(A,i(i(i(B,C),B),i(D,B)))).  [hyper(2,a,40,a,b,33,a)].
+44 t(i(i(A,B),i(i(B,C),i(A,C)))).  [hyper(2,a,35,a,b,42,a)].
+45 t(i(i(i(A,B),i(i(C,D),C)),i(B,i(E,C)))).  [hyper(2,a,43,a,b,26,a)].
+46 t(i(i(i(i(A,B),i(C,B)),D),i(i(C,A),D))).  [hyper(2,a,44,a,b,44,a)].
+47 t(i(i(A,i(i(B,C),B)),i(A,i(D,B)))).  [hyper(2,a,45,a,b,42,a)].
+48 t(i(i(i(A,B),C),i(i(C,A),i(D,A)))).  [hyper(2,a,47,a,b,46,a)].
+49 $F.  [hyper(4,a,48,a,b,21,a)].
+
+============================== end of proof ==========================
+
+============================== STATISTICS ============================
+
+Given=43. Generated=908. Kept=47. proofs=1.
+Usable=40. Sos=4. Demods=0. Limbo=0, Disabled=6. Hints=41.
+Kept_by_rule=0, Deleted_by_rule=787.
+Forward_subsumed=73. Back_subsumed=3.
+Sos_limit_deleted=0. Sos_displaced=0. Sos_removed=0.
+New_demodulators=0 (0 lex), Back_demodulated=0. Back_unit_deleted=0.
+Demod_attempts=0. Demod_rewrites=0.
+Res_instance_prunes=0. Para_instance_prunes=0. Basic_paramod_prunes=0.
+Nonunit_fsub_feature_tests=0. Nonunit_bsub_feature_tests=2.
+Megabytes=0.23.
+User_CPU=0.00, System_CPU=0.00, Wall_clock=0.
+
+============================== end of statistics =====================
+
+============================== end of search =========================
+
+THEOREM PROVED
+
+Exiting with 1 proof.
+
+Process 45821 exit (max_proofs) Sat Dec 19 17:57:08 2026

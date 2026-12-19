@@ -1,0 +1,90 @@
+% Shortened single conjunctive pure-forward Prover9 2009-11A replay for E_AN.
+
+set(raw).
+set(prolog_style_variables).
+set(paramodulation).
+set(para_units_only).
+set(para_from_small).
+set(unit_deletion).
+set(restrict_denials).
+set(input_sos_first).
+set(breadth_first_hints).
+assign(max_weight, 0).
+assign(max_proofs, 1).
+set(limit_hint_matchers).
+clear(print_given).
+
+formulas(sos).
+a(n(a(a(A,n(B)),C)),n(a(n(B),n(a(a(C,D),A))))) = B.
+end_of_list.
+
+formulas(hints).
+a(n(a(a(A,n(B)),n(a(a(C,n(D)),E)))),n(a(n(B),n(a(D,A))))) = B.
+a(n(a(a(n(a(n(A),n(a(a(B,C),D)))),n(E)),n(a(a(F,n(n(a(a(D,n(A)),B)))),G)))),n(a(n(E),n(A)))) = E.
+a(n(a(A,n(a(a(B,n(C)),D)))),n(a(n(a(n(A),n(a(E,F)))),n(a(C,n(a(a(F,n(A)),n(a(a(G,n(E)),H))))))))) = a(n(A),n(a(E,F))).
+a(n(a(A,n(a(B,C)))),n(a(n(a(n(A),n(a(D,E)))),n(a(a(n(B),n(F)),n(a(a(E,n(A)),n(a(a(G,n(D)),H))))))))) = a(n(A),n(a(D,E))).
+a(a(A,n(B)),C) = a(n(a(a(n(a(a(C,D),A)),n(a(a(A,n(B)),C))),n(a(a(E,n(n(B))),F)))),n(B)).
+a(n(a(A,n(a(a(B,n(C)),D)))),n(a(n(a(n(A),n(a(E,F)))),n(a(C,n(a(a(F,n(A)),n(a(a(a(G,n(E)),H),I))))))))) = a(n(A),n(a(E,F))).
+a(n(a(A,n(a(a(B,n(n(a(n(n(A)),n(a(C,a(D,n(E)))))))),F)))),n(a(n(n(A)),n(a(C,a(D,n(E))))))) = a(n(A),n(a(E,n(E)))).
+a(n(a(a(A,n(B)),n(a(C,D)))),n(a(n(B),n(a(a(n(C),n(E)),A))))) = B.
+a(n(a(A,n(a(B,C)))),n(a(n(a(n(A),n(D))),n(a(a(n(B),n(E)),n(a(a(n(a(n(D),n(a(a(F,G),H)))),n(A)),n(a(a(I,n(n(a(a(H,n(D)),F)))),J))))))))) = a(n(A),n(D)).
+a(n(a(A,n(a(a(B,n(n(a(n(n(A)),n(C))))),D)))),n(a(n(n(A)),n(C)))) = a(n(A),n(a(n(A),n(n(A))))).
+a(n(a(a(n(A),n(a(B,n(a(a(C,n(n(a(n(n(B)),n(A))))),D))))),n(a(a(E,n(n(n(B)))),F)))),n(a(n(B),n(a(n(B),n(n(B))))))) = a(B,n(a(a(C,n(n(a(n(n(B)),n(A))))),D))).
+a(n(a(A,n(a(a(B,n(n(n(n(A))))),C)))),n(a(n(n(A)),n(a(n(n(A)),n(n(n(A)))))))) = a(n(A),n(a(a(D,n(n(a(n(n(n(A))),n(a(a(E,n(A)),D)))))),E))).
+a(n(a(A,n(a(a(a(B,n(n(n(n(A))))),C),D)))),n(a(n(n(A)),n(a(n(n(A)),n(n(n(A)))))))) = a(n(A),n(a(a(E,n(n(a(n(n(n(A))),n(a(a(F,n(A)),E)))))),F))).
+a(n(A),n(a(a(B,n(n(a(n(n(n(A))),n(a(a(C,n(A)),B)))))),C))) = a(n(A),n(a(n(A),n(n(A))))).
+a(n(a(a(A,n(B)),C)),n(a(n(B),n(a(n(B),n(n(B))))))) = B.
+a(n(a(a(A,n(B)),C)),n(a(n(a(B,n(a(a(D,n(n(a(n(n(B)),n(E))))),F)))),n(a(n(n(B)),n(E)))))) = B.
+a(n(a(a(A,n(B)),C)),n(a(n(B),n(a(D,n(D)))))) = B.
+a(n(a(a(a(A,n(B)),C),D)),n(a(n(a(B,n(a(a(E,n(n(a(n(n(B)),n(F))))),G)))),n(a(n(n(B)),n(F)))))) = B.
+a(A,n(a(a(B,n(n(a(n(n(A)),n(n(n(A))))))),C))) = A.
+a(n(a(a(A,n(B)),n(a(C,n(D))))),n(a(n(B),n(a(D,A))))) = B.
+a(n(a(a(n(a(a(A,n(n(a(n(n(B)),n(n(n(B))))))),C)),n(D)),n(a(E,n(B))))),n(a(n(D),n(B)))) = D.
+a(n(a(A,n(B))),n(a(n(B),n(a(C,A))))) = B.
+a(n(a(A,n(B))),n(n(B))) = B.
+a(n(a(A,B)),n(a(n(n(A)),n(a(a(B,C),n(a(D,n(A)))))))) = n(A).
+a(n(a(A,B)),n(a(n(n(A)),n(a(B,C))))) = n(A).
+a(n(a(A,n(a(a(a(B,n(C)),D),E)))),n(a(n(n(A)),n(C)))) = n(A).
+a(n(A),n(a(B,n(B)))) = n(A).
+a(n(a(A,n(B))),n(a(a(n(B),n(a(C,n(C)))),n(a(D,A))))) = B.
+n(a(n(a(A,n(A))),n(B))) = B.
+a(n(A),n(A)) = n(A).
+a(n(n(A)),n(n(A))) = A.
+n(n(A)) = A.
+a(n(a(A,B)),n(a(A,n(a(B,C))))) = n(A).
+a(n(a(A,B)),n(a(A,n(B)))) = n(A).
+n(a(n(a(A,B)),n(a(A,n(B))))) = A.
+a(n(A),n(a(B,A))) = n(A).
+n(a(n(A),n(a(B,A)))) = A.
+a(A,n(a(n(a(B,A)),n(a(C,n(A)))))) = a(B,A).
+a(A,B) = a(B,A).
+a(n(a(n(A),B)),n(a(n(a(C,A)),n(a(a(B,D),n(A)))))) = a(C,A).
+a(a(A,B),C) = a(n(a(n(C),A)),a(A,B)).
+a(n(a(n(A),B)),a(B,n(a(a(C,n(n(a(n(n(B)),n(n(n(B))))))),D)))) = a(B,A).
+a(a(A,n(a(a(B,n(n(a(n(n(A)),n(n(n(A))))))),C))),n(a(n(D),A))) = a(A,D).
+a(A,n(a(n(B),A))) = a(A,B).
+a(a(A,B),a(n(C),A)) = a(a(A,B),n(a(a(A,B),C))).
+a(a(A,B),a(C,A)) = a(a(A,B),n(a(a(A,B),n(C)))).
+a(A,n(a(A,n(B)))) = a(A,B).
+a(a(A,B),a(C,A)) = a(a(A,B),C).
+a(a(A,B),a(C,B)) = a(a(B,A),C).
+a(a(A,B),a(C,B)) = a(C,a(B,A)).
+a(a(A,B),a(C,B)) = a(A,a(B,C)).
+a(A,a(B,C)) = a(C,a(B,A)).
+a(A,a(B,C)) = a(B,a(C,A)).
+n(a(n(A),n(a(B,n(B))))) = A.
+a(A,A) = A.
+a(A,n(A)) = a(B,n(B)).
+end_of_list.
+
+formulas(goals).
+(
+  a(P,P) = P
+  &
+  a(P,a(Q,R)) = a(Q,a(R,P))
+  &
+  a(P,n(a(P,n(Q)))) = a(P,Q)
+  &
+  a(P,n(P)) = a(Q,n(Q))
+).
+end_of_list.

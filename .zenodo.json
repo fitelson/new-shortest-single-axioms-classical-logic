@@ -1,7 +1,7 @@
 {
   "title": "New Short(est) Single Axioms for Classical Logic: search code and proof archive",
-  "version": "1.1.0",
-  "description": "Search code, candidate-to-evidence tables, equational lower-bound records, and machine-checkable Prover9 certificates accompanying New Short(est) Single Axioms for Classical Logic. The CD C/N weight-19 elimination and weight-21 shortestness/search claims are restricted to DN-free formulas with at most six distinct variables. CD C/f shortestness remains open because of F17; the separate equational C/f shortestness result is unchanged. The archive preserves legacy generator source and historical transcripts, identifies older Vampire versions, and includes the official LADR-2009-11A Prover9 and Vampire 5.0.1 sources and reference executables. Licensing and provenance are documented in THIRD_PARTY_NOTICES.md, REPRODUCIBILITY_AUDIT.md, and CANDIDATE_INDEX.md.",
+  "version": "1.2.0",
+  "description": "Search code, candidate records and proof certificates accompanying New Short(est) Single Axioms for Classical Logic. Version 1.2.0 adds shorter proofs for all 29 problems in version 1.1.0. The original certificates, premises and goals are unchanged. The total falls from 2,364 to 1,311 derived steps (44.5% fewer). The supplement includes 18 condensed-detachment basis proofs, seven Wos-pure C/N circle proofs, four equational proofs by pure paramodulation, and a verification script for the Prover9 2009-11A replays. The reductions concern proof length. The condensed-detachment C/N weight-19 elimination and weight-21 shortestness claims remain restricted to double-negation-free formulas with at most six distinct variables. F17 (C/f) and O4 (C/o) remain open under condensed detachment. The equational C/f shortestness result is unchanged. The archive includes the historical generator, candidate-to-evidence tables, lower-bound records, and reference distributions of LADR-2009-11A and Vampire 5.0.1. See THIRD_PARTY_NOTICES.md for licensing and REPRODUCIBILITY_AUDIT.md for provenance.",
   "creators": [
     {
       "name": "Fitelson, Branden",
@@ -23,6 +23,7 @@
     "condensed detachment",
     "equational logic",
     "Prover9",
-    "Vampire"
+    "Vampire",
+    "proof shortening"
   ]
 }

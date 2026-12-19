@@ -13,6 +13,23 @@ longer claimed to be proved shortest. This correction does not affect the
 separate equational C/f result below. The candidate is being investigated by
 Branden; no further automated search is to be launched as part of this revision.
 
+## December 19, 2026 · Shortened certificates (v1.2.0)
+
+The [supplement](proofs/shortened_2026-12/README.md) pairs each original input
+with a new replay of the same problem. We compared the premises and goals
+of all 29 pairs and replayed the shortened proofs with the archived
+LADR-2009-11A executable. The original inputs and outputs are unchanged.
+The search for shorter proofs did not change the candidate lists or resolve
+any open shortestness question.
+
+Run `python3 tools/verify_shortened_2026_12.py --replay --jobs 2` from the
+repository root on macOS ARM64. The verifier reads the seven circle axioms
+from the original inputs. For each leg it checks both endpoints and excludes
+the other five axioms up to variable renaming in the CD Machine derivation,
+the saved Prover9 proof and the fresh replay. It checks zero new demodulators
+and zero demodulation rewrites for the four equational proofs and compares
+all 29 fresh proof lengths with the saved Prover9 lengths.
+
 ## Reference environment and historical provenance
 
 The reference environment below applies to the newer implementation and
@@ -44,7 +61,7 @@ ledger rather than inferred from an empty model file.
 
 ## Compatibility and accounting checks
 
-The test suite currently passes twelve tests.  These cover
+All 17 tests passed for v1.2.0. They cover the candidate archive,
 the exact prover version, all run-template parses, formula quantifier scope,
 Vampire result classification, Vampire 5.0.1 constant definitions, and the
 disjoint-counter reconciliation invariant, as well as exact headline lengths,

@@ -4,7 +4,14 @@ Search code and machine-checkable proof archive by Branden Fitelson,
 Matthew J. Walsh, and OpenAI Codex. This repository extends Walsh's original
 `Short-Axiom-Searching` code and accompanies the paper of the same title.
 
-See `AUTHORS.md` for authorship information.
+**Version 1.2.0** adds [shorter proofs for all 29 archived problems](proofs/shortened_2026-12/README.md).
+With the same premises and goals, the total falls from 2,364 to 1,311 derived
+steps (44.5% fewer). The [original certificates](proofs/official/prover9/)
+are unchanged from [v1.1.0](https://doi.org/10.5281/zenodo.23443554), the
+version cited in the paper. The reductions concern proof length. All results
+and open questions about axiom length remain as before.
+
+[All versions on Zenodo](https://doi.org/10.5281/zenodo.21826994) · [Authors](AUTHORS.md) · [Archive contents](ARCHIVE_CONTENTS.md)
 
 The current root-level implementation and the preserved historical generator
 are distinct. [legacy/README.md](legacy/README.md) documents the source
@@ -38,19 +45,16 @@ result for the 17-symbol **equational** C/f axiom is unchanged.
 each equational target basis, including Prior's 1969 correction of the
 C/N misprint and the notation changes for O/N and A/N.
 
-The repository has four release-critical components:
+## What the archive contains
 
-1. the single-axiom search code and reproducibility tools;
-2. 29 canonical Prover9 input/output pairs: 21 complete-basis verifications
-   for displayed axioms, one additional independently discovered A/N axiom,
-   and seven Wos-pure C/N circle legs; and
-3. William McCune's last official Prover9 release, LADR-2009-11A, preserved as
-   the unmodified source archive together with the reference executable; and
-4. Vampire 5.0.1, preserved as the official tagged source archive together
-   with its license and the macOS ARM64 reference executable used for the
-   archived searches.
-
-See `ARCHIVE_CONTENTS.md` for the precise inventory.
+1. Single-axiom search code, candidate records and reproducibility tools.
+2. The 29 canonical Prover9 input/output pairs covering 21 basis proofs for
+   displayed axioms, one additional A/N axiom and seven Wos-pure C/N circle legs.
+3. Shortened proofs for the same 29 problems, with CD Machine and Paramod
+   Machine derivations, Prover9 inputs and outputs, and a comparison by problem.
+4. William McCune's official LADR-2009-11A source archive and the Prover9
+   executable used for both sets of certificates.
+5. Vampire 5.0.1 source archives, license and macOS ARM64 reference executable.
 
 ## Installation
 
@@ -218,7 +222,7 @@ Run every canonical input that lacks an output with:
 JOBS=8 tools/run_official_prover9_replays.sh
 ```
 
-Audit the complete archive without changing any saved output:
+Check the release manifest and the canonical proofs from the repository root.
 
 ```sh
 python3 tools/verify_release.py
@@ -232,6 +236,21 @@ The non-replay audit also authenticates both vendored theorem-prover releases
 and checks every archived equational lower-bound shard, reconciliation flag,
 and survivor count.
 
+## Shortened proofs in v1.2.0
+
+The [comparison tables](proofs/shortened_2026-12/README.md) distinguish
+derived steps from the proof lengths reported by Prover9. Run the first
+command to check the saved supplement using Python 3. The second also
+replays all 29 shortened inputs with the bundled macOS ARM64 executable.
+
+```sh
+python3 tools/verify_shortened_2026_12.py
+python3 tools/verify_shortened_2026_12.py --replay --jobs 2
+```
+
+Both commands leave the saved outputs intact. The two verification scripts
+cover 58 replays of 29 distinct problems.
+
 ## Principal lower-bound runs
 
 The following are reference frontier commands. Completed-run evidence is
@@ -239,16 +258,12 @@ identified separately in `REPRODUCIBILITY_AUDIT.md`; an invocation listed
 here is not itself a completion certificate. In particular, the paper's
 C/N claims remain scoped to DN-free formulas with at most six variables.
 
-```python3 run.py CN_LOWER1 19 runs/cn_definition.json```
-
-```python3 run.py CF_LOWER1 17 runs/cf_definition.json```
-
-```python3 run.py CT_LOWER1 17 runs/ct_definition.json```
-
-```python3 run.py BACF_LOWER1 15 runs/bacf_definition.json```
-
-```python3 run.py BAAN_LOWER1 19 runs/baan_definition.json```
-
-```python3 run.py BAON_LOWER1 19 runs/baon_definition.json```
-
-```python3 run.py BACN_LOWER1 16 runs/bacn_definition.json```
+```sh
+python3 run.py CN_LOWER1 19 runs/cn_definition.json
+python3 run.py CF_LOWER1 17 runs/cf_definition.json
+python3 run.py CT_LOWER1 17 runs/ct_definition.json
+python3 run.py BACF_LOWER1 15 runs/bacf_definition.json
+python3 run.py BAAN_LOWER1 19 runs/baan_definition.json
+python3 run.py BAON_LOWER1 19 runs/baon_definition.json
+python3 run.py BACN_LOWER1 16 runs/bacn_definition.json
+```

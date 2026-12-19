@@ -34,6 +34,23 @@ fixes the exact archived bytes.
 Meredith--Prior sources and Prior's 1969 corrigendum. The goal formulas and
 saved proof outputs are unchanged by this source check.
 
+## Shortened proofs in v1.2.0
+
+[The December 2026 supplement](proofs/shortened_2026-12/README.md) preserves the
+same labels, source axioms and goals as the 29 canonical proofs.
+
+- `prover9/` contains 29 input/output pairs for LADR-2009-11A.
+- `cd_machine/` contains the 18 basis proofs and the seven C/N circle legs.
+- `paramod_machine/` contains the four equational derivations, including the
+  separate historical A/N problem.
+- The comparison tables give the derived step counts and Prover9 statistics.
+  The supplement's `SHA256SUMS` covers all 88 other files in that directory.
+
+From the repository root, run `python3 tools/verify_shortened_2026_12.py`.
+Add `--replay` for fresh runs using the macOS ARM64 reference binary.
+The saved proofs suffice to check the results without repeating the searches
+that found them.
+
 ## Reference Prover9 release
 
 `vendor/prover9-2009-11A/` contains William McCune's unmodified official
