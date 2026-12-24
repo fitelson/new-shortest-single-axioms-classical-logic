@@ -9,8 +9,8 @@ authors:
   - family-names: Walsh
     given-names: Matthew J.
   - name: OpenAI Codex
-version: 1.2.0
-date-released: 2026-12-19
+version: 1.3.0
+date-released: 2026-12-24
 repository-code: "https://github.com/fitelson/new-shortest-single-axioms-classical-logic"
 license: MIT
 keywords:

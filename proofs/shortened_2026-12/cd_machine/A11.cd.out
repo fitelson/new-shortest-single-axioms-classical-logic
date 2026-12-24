@@ -1,4 +1,4 @@
-=== Joint Proof (22 steps) ===
+=== Joint Proof (21 steps) ===
    1. CCabCCCcCdeCbCaOCad <19,5>  [Axiom]
    2. CCCaCbcCCCCdCefCgChOCheCChgOCChgb <33,8>  [D 1, 1]
    3. CCCaCbcCCCdefCCCgCfhCCCCiCjkCeCdOCdjCCdeOOCCCgCfhCCCCiCjkCeCdOCdjCCdeOb <71,11>  [D 1, 2]
@@ -6,22 +6,21 @@
    5. CCabCCbcCac <11,3>  [D 4, 4]
    6. CCCCabCcbdCCcad <15,4>  [D 5, 5]
    7. CCaCCbCcdCeCfOCCfeCaCfc <23,6>  [D 6, 4]
-   8. CCCaCbcCCCdeCfeCCfdOCCfdb <25,6>  [D 1, 5]
-   9. CCabCCbCCcCOdCCefCaOCae <23,6>  [D 7, 7]
-  10. CCCaCObcc <9,3>  [D 8, 9]
+   8. CCabCCbCCcCOdCCefCaOCae <23,6>  [D 7, 7]
+   9. CCCCabCcbCCdCOeCCfgCCcaOCCcaf <29,7>  [D 8, 5]
+  10. CCCaCObcc <9,3>  [D 9, 7]
   11. CCCaCbcCCOdCeOCeb <17,5>  [D 10, 1]
-  12. CCaCCbCOcCCdeCCCfCOgaOCCCfCOgad <31,7>  [D 9, 10]
-  13. CCCaCObCCcdOc <13,4>  [D 12, 1]
-  14. CaCCCObCaOc <11,3>  [D 11, 13]
-  15. CCabCcCac <9,3>  [D 7, 14]
-  16. CaCba <5,2>  [D 15, 14]
-  17. CCabCcCCbdCad <13,4>  [D 6, 16]
-  18. CCaCbOCCabCac <13,3>  [D 7, 17]
-  19. CCCCabCacCCdCOeCCfgCCaCbOOCCaCbOf <33,7>  [D 9, 18]
-  20. CCCaCObCCcdeCCCcdCeOc <21,5>  [D 6, 19]
-  21. CCCaOCCabOa <11,2>  [D 20, 18]
-  22. CCCabaa <7,2>  [D 6, 21]
-  23. COa <3,1>  [D 10, 10]
-Length of proof is 22.
+  12. CCCaCbcCdCCCeCOfdOCCCeCOfdb <27,6>  [D 1, 10]
+  13. COa <3,1>  [D 10, 10]
+  14. CCCaCObCCcdOc <13,4>  [D 12, 5]
+  15. CaCCCObCaOc <11,3>  [D 11, 14]
+  16. CCabCcCac <9,3>  [D 7, 15]
+  17. CaCba <5,2>  [D 10, 16]
+  18. CCabCcCCbdCad <13,4>  [D 6, 17]
+  19. CCaCbOCCabCac <13,3>  [D 7, 18]
+  20. CCCCabCacdCCaCbOd <17,4>  [D 5, 19]
+  21. CCCabCCacOCCaCbOCCabd <21,4>  [D 20, 20]
+  22. CCCabaa <7,2>  [D 9, 21]
+Length of proof is 21.
 Maximum formula weight is 71. Maximum number of distinct variables is 11.
-Proof complete: 22 steps
+Proof complete: 21 steps

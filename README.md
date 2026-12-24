@@ -4,9 +4,11 @@ Search code and machine-checkable proof archive by Branden Fitelson,
 Matthew J. Walsh, and OpenAI Codex. This repository extends Walsh's original
 `Short-Axiom-Searching` code and accompanies the paper of the same title.
 
-**Version 1.2.0** adds [shorter proofs for all 29 archived problems](proofs/shortened_2026-12/README.md).
-With the same premises and goals, the total falls from 2,364 to 1,311 derived
-steps (44.5% fewer). The [original certificates](proofs/official/prover9/)
+**Version 1.3.0** gives [shorter proofs of 18 archived condensed-detachment
+problems](proofs/shortened_2026-12/README.md) than v1.2.0, which shortened all
+29 archived proofs. With the same premises and goals, the total falls from
+2,364 derived steps in v1.1.0 to 1,311 in v1.2.0 and 1,227 here (48.1% fewer
+than v1.1.0). The [original certificates](proofs/official/prover9/)
 are unchanged from [v1.1.0](https://doi.org/10.5281/zenodo.23443554), the
 version cited in the paper. The reductions concern proof length. All results
 and open questions about axiom length remain as before.
@@ -236,7 +238,7 @@ The non-replay audit also authenticates both vendored theorem-prover releases
 and checks every archived equational lower-bound shard, reconciliation flag,
 and survivor count.
 
-## Shortened proofs in v1.2.0
+## Shortened proofs in v1.3.0
 
 The [comparison tables](proofs/shortened_2026-12/README.md) distinguish
 derived steps from the proof lengths reported by Prover9. Run the first

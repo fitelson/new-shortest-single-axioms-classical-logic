@@ -34,10 +34,11 @@ fixes the exact archived bytes.
 Meredith--Prior sources and Prior's 1969 corrigendum. The goal formulas and
 saved proof outputs are unchanged by this source check.
 
-## Shortened proofs in v1.2.0
+## Shortened proofs in v1.3.0
 
 [The December 2026 supplement](proofs/shortened_2026-12/README.md) preserves the
-same labels, source axioms and goals as the 29 canonical proofs.
+same labels, source axioms and goals as the 29 canonical proofs. Eighteen of its
+condensed-detachment proofs are new in v1.3.0, and the other 11 date from v1.2.0.
 
 - `prover9/` contains 29 input/output pairs for LADR-2009-11A.
 - `cd_machine/` contains the 18 basis proofs and the seven C/N circle legs.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify all 29 shortened proofs under proofs/shortened_2026-12/ (v1.2.0):
+"""Verify all 29 shortened proofs under proofs/shortened_2026-12/ (v1.3.0):
   - SHA256SUMS integrity and agreement with the original premises and goals
   - Vendored LADR-2009-11A Prover9 banner & THEOREM PROVED
   - Zero demodulation (New_demodulators=0, Demod_rewrites=0) on all 4 equational proofs

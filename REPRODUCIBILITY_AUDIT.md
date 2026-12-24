@@ -13,6 +13,17 @@ longer claimed to be proved shortest. This correction does not affect the
 separate equational C/f result below. The candidate is being investigated by
 Branden; no further automated search is to be launched as part of this revision.
 
+## December 24, 2026 · Shorter condensed-detachment proofs (v1.3.0)
+
+Eighteen condensed-detachment proofs in the [supplement](proofs/shortened_2026-12/README.md)
+are shorter than in v1.2.0. The basis proofs fall from 633 to 598 derived steps
+and the circle proofs from 427 to 378. CD Machine's proof checker accepts each
+new derivation, and a Prover9 LADR-2009-11A replay derives exactly the same
+lines up to variable renaming. The replay of circle leg 7 clears `back_subsume`.
+The original certificates, the four equational proofs, the candidate lists and
+the open shortestness questions are unchanged. The verification commands below
+apply to both versions.
+
 ## December 19, 2026 · Shortened certificates (v1.2.0)
 
 The [supplement](proofs/shortened_2026-12/README.md) pairs each original input
@@ -61,7 +72,7 @@ ledger rather than inferred from an empty model file.
 
 ## Compatibility and accounting checks
 
-All 17 tests passed for v1.2.0. They cover the candidate archive,
+All 17 tests passed for v1.3.0. They cover the candidate archive,
 the exact prover version, all run-template parses, formula quantifier scope,
 Vampire result classification, Vampire 5.0.1 constant definitions, and the
 disjoint-counter reconciliation invariant, as well as exact headline lengths,
